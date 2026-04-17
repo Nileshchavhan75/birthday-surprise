@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Happy Birthday Sakshi! 🎂💖</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="confetti-container"></div>
+
+    <!-- Screen 1: Typing Animation + Candle -->
+    <div class="screen typing-screen active" id="typingScreen">
+        <div class="typing-container">
+            <div class="text-container">
+                <h1 class="typing-text" id="typingText"></h1>
+                <div class="cursor"></div>
+            </div>
+            
+            <!-- Candle Section -->
+            <div class="front-candle">
+                <div class="candle" id="frontCandle">
+                    <div class="flame" id="frontFlame"></div>
+                    <div class="wick"></div>
+                </div>
+                <div class="cake-small">
+                    <div class="cake-layer-small"></div>
+                    <div class="cake-layer-small pink"></div>
+                    <div class="cake-layer-small"></div>
+                </div>
+                <p class="candle-hint">✨ Click the flame to make a wish! ✨</p>
+                <button class="reset-candle-small" id="resetFrontCandle">🔄 Relight Candle</button>
+            </div>
+            
+            <button class="continue-btn pulse" id="nextToPhotos">
+                Memories <i class="fas fa-heart"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Screen 2: Photo Gallery -->
+    <div class="screen gallery-screen" id="galleryScreen">
+        <div class="gallery-container">
+            <h2 class="fade-in">✨ Beautiful Memories ✨</h2>
+            <p class="subtitle">Click on any photo to see it bigger</p>
+            
+            <div class="floating-grid" id="photoGrid">
+                <!-- 15 photos will be dynamically added by JavaScript -->
+            </div>
+            <button class="continue-btn shine" id="nextToWish">
+                Birthday Wish <i class="fas fa-star"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Screen 3: Birthday Wish Page -->
+    <div class="screen wish-screen" id="wishScreen">
+        <div class="wish-container">
+            <div class="wish-card">
+                <div class="wish-header">
+                    <i class="fas fa-birthday-cake"></i>
+                    <h2>Happy Birthday, Sakshi! 🎂</h2>
+                </div>
+                <div class="wish-body">
+                    <p class="wish-text">On this special day, I just wanted to let you know...</p>
+                    <p class="wish-highlight">You're an amazing person and an even more amazing friend! 🦉🎇💖</p>
+                    <p>Great to have you in my life, buddy! And in this project phase, half of my tension gets reduced because of you 😂😁🦉</p>
+                    <p>May this year bring you everything you've been wishing for — success, happiness, love, and endless joy.</p>
+                    <p>Thank you for being the wonderful person you are. The world is brighter because you're in it! ✨</p>
+                    <p class="wish-blessing">Stay blessed, keep shining, and never stop being YOU! 🌟</p>
+                </div>
+                <div class="wish-footer">
+                    <p>With warmest wishes,</p>
+                    <p class="wish-signature">Your friend Nilya 😊🎉❤️</p>
+                </div>
+            </div>
+            <button class="heart-btn" id="backToStart">
+                <i class="fas fa-heart"></i> Back to Start
+            </button>
+        </div>
+    </div>
+
+    <!-- Photo Modal -->
+    <div class="modal" id="photoModal">
+        <div class="modal-content slide-in">
+            <span class="close-modal">&times;</span>
+            <img id="modalImg" src="" alt="">
+            <div id="modalCaption"></div>
+        </div>
+    </div>
+
+    <!-- Floating Hearts -->
+    <div class="hearts-container"></div>
+
+    <audio id="bgMusic" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="music-control">
+        <button id="musicBtn">
+            <i class="fas fa-music"></i>
+            <span>Music</span>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
